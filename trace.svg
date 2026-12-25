@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="500" viewBox="0 0 1040 500">
+<title>Encoder Edge Lab simulated pin capture</title>
+<rect width="1040" height="500" rx="16" fill="#0c1c30"/>
+<g font-family="DejaVu Sans,sans-serif" font-size="18" fill="#eef6ff">
+<text x="40" y="52" font-size="32" font-weight="bold">Encoder Edge Lab</text>
+<text x="990" y="50" text-anchor="end">C11  /  SIMULATED CAPTURE</text>
+<text x="40" y="96" fill="#aac1dc">Two contact reversals, one forward cycle, a missed state and one reverse cycle</text>
+<path d="M130 135v284" stroke="#27405b"/><text x="150" y="448">0</text>
+<path d="M188 135v284" stroke="#27405b"/><text x="208" y="448">1</text>
+<path d="M246 135v284" stroke="#27405b"/><text x="266" y="448">2</text>
+<path d="M304 135v284" stroke="#27405b"/><text x="324" y="448">3</text>
+<path d="M362 135v284" stroke="#27405b"/><text x="382" y="448">4</text>
+<path d="M420 135v284" stroke="#27405b"/><text x="440" y="448">5</text>
+<path d="M478 135v284" stroke="#27405b"/><text x="498" y="448">6</text>
+<path d="M536 135v284" stroke="#27405b"/><text x="556" y="448">7</text>
+<path d="M594 135v284" stroke="#27405b"/><text x="614" y="448">8</text>
+<text x="609" y="388" fill="#60eed1">+1</text>
+<path d="M652 135v284" stroke="#27405b"/><text x="672" y="448">9</text>
+<path d="M710 135v284" stroke="#27405b"/><text x="730" y="448">10</text>
+<rect x="710" y="135" width="58" height="284" fill="#ffb260" opacity=".16"/>
+<text x="715" y="388" fill="#ffb260">fault</text>
+<path d="M768 135v284" stroke="#27405b"/><text x="788" y="448">11</text>
+<path d="M826 135v284" stroke="#27405b"/><text x="846" y="448">12</text>
+<path d="M884 135v284" stroke="#27405b"/><text x="904" y="448">13</text>
+<path d="M942 135v284" stroke="#27405b"/><text x="962" y="448">14</text>
+<text x="957" y="388" fill="#60eed1">-1</text>
+<text x="42" y="190">A</text><polyline points="130,210 188,210 188,210 246,210 246,210 304,210 304,210 362,210 362,210 420,210 420,210 478,210 478,150 536,150 536,150 594,150 594,210 652,210 652,210 710,210 710,150 768,150 768,150 826,150 826,210 884,210 884,210 942,210 942,150 1000,150" stroke="#5ae6cf" stroke-width="4" fill="none"/>
+<text x="42" y="300">B</text><polyline points="130,320 188,320 188,260 246,260 246,320 304,320 304,260 362,260 362,320 420,320 420,260 478,260 478,260 536,260 536,320 594,320 594,320 652,320 652,260 710,260 710,320 768,320 768,260 826,260 826,260 884,260 884,320 942,320 942,320 1000,320" stroke="#7abaff" stroke-width="4" fill="none"/>
+<text x="40" y="388">Event</text><text x="40" y="448">Sample</text></g></svg>
